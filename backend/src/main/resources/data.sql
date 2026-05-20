@@ -9,7 +9,7 @@ VALUES
 -- Insert Plants
 INSERT INTO plants (name, scientific_name, category_id, light_requirement, watering_frequency, humidity_requirement, description, toxicity_level, image_url)
 VALUES
-('Monstera Deliciosa', 'Epipremnum pinnatum', 1, 'Luz indirecta', 'Una vez por semana', 'Media', 'Planta trepadora con hojas grandes y agujeros caracteristicos. Muy popular como planta de interior por su aspecto exotico y facil mantenimiento.', 'Levemente toxica', 'https://nurserynisarga.in/product/swiss-cheese-plant/'),
+('Monstera Deliciosa', 'Epipremnum pinnatum', 1, 'Luz indirecta', 'Una vez por semana', 'Media', 'Planta trepadora con hojas grandes y agujeros caracteristicos. Muy popular como planta de interior por su aspecto exotico y facil mantenimiento.', 'Levemente toxica', 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ82-_rhfp802qBpoAd1aK9lGhC_Jmagb8rJs4gvfyBz1Lj5rvLpXEPZhnZZZ1t1MXtN9rGVrplNDK3m4RJsVTIjqBu5UKyQkmGlAx_Ohs&s=10'),
 
 ('Pothos', 'Epipremnum aureum', 1, 'Luz indirecta', 'Una vez por semana', 'Media', 'Planta trepadora perfecta para principiantes. Crece rapidamente y puede adaptarse a diferentes condiciones de luz. Hojas verdes o variegadas.', 'Toxica para mascotas', 'https://www.inkbird.com/cdn/shop/articles/pothos-plant-care_74b75b4e-7f00-4c8d-b4fe-5094fdb75d45.jpg?v=1764574719'),
 
